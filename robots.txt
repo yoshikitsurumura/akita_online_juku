@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
-
+Sitemap: https://yoshikitsurumura.github.io/akita_online_juku/sitemap.xml
